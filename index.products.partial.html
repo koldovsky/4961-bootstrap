@@ -1,69 +1,59 @@
 <section id="products" class="products container">
-    <h2 class="products__title">Products</h2>
-    <div class="products__list">
-        <article class="products__item">
-            <img class="products__image" src="img/baby-yoda.svg" alt="Baby Yoda">
-            <h3 class="products__name">Baby Yoda</h3>
-            <p class="products__description">Lorem ipsum <a href="#">dolor</a> sit amet consectetur, adipisicing elit.
-                Porro fuga autem possimus eveniet facere, non minus magnam obcaecati, tenetur recusandae, corporis itaque
-                suscipit. Vero illo nulla asperiores laudantium tempore porro!
-            </p>
-            <div class="products__actions">
-                <button class="products__button products__button--info button button-card">
-                    Info
-                </button>
-                <button class="products__button products__button--buy button button-card">
-                    Buy
-                </button>
-            </div>
-        </article>
-        <article class="products__item">
-            <img class="products__image" src="img/banana.svg" alt="Banana" />
-            <h3 class="products__name">Banana</h3>
-            <p class="products__description">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Porro fuga autem
-                possimus eveniet facere, non minus magnam obcaecati, tenetur recusandae, corporis itaque suscipit. Vero
-                illo nulla asperiores laudantium tempore porro!
-            </p>
-            <div class="products__actions">
-                <button class="products__button products__button--info button button-card">
-                    Info
-                </button>
-                <button class="products__button products__button--buy button button-card">
-                    Buy
-                </button>
-            </div>
-        </article>
-        <article class="products__item">
-            <img class="products__image" src="img/girl.svg" alt="Girl" />
-            <h3 class="products__name">Girl</h3>
-            <p class="products__description">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Porro fuga autem
-                possimus eveniet facere, non minus magnam obcaecati, tenetur recusandae, corporis itaque suscipit. Вero
-                illo nulla asperiores laudantium tempore porro!
-            </p>
-            <div class="products__actions">
-                <button class="products__button products__button--info button button-card">
-                    Info
-                </button>
-                <button class="products__button products__button--buy button button-card">
-                    Buy
-                </button>
-            </div>
-        </article>
-        <article class="products__item">
-            <img class="products__image" src="img/viking.svg" alt="Viking" />
-            <h3 class="products__name products__name--viking">Viking</h3>
-            <p class="products__description">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Porro fuga autem
-                possimus eveniet facere, non minus magnam obcaecati, tenetur recusandae, corporis itaque suscipit. Вero
-                illo nulla asperiores laudantium tempore porro!
-            </p>
-            <div class="products__actions">
-                <button class="products__button products__button--info button button-card">
-                    Info
-                </button>
-                <button class="products__button products__button--buy button button-card">
-                    Buy
-                </button>
-            </div>
-        </article>
-    </div>
+  <h2 class="products__title">Products</h2>
+  <div class="products__list row">
+    <article class="card col-12 col-sm-6 col-md-4 col-lg-3">
+      <img src="img/baby-yoda.svg" class="card-img-top" alt="Baby Yoda" />
+      <div class="card-body">
+        <h5 class="card-title">Baby Yoda</h5>
+        <p class="card-text">
+          Lorem ipsum <a href="#">dolor</a> sit amet consectetur, adipisicing
+          elit. Porro fuga autem possimus eveniet facere, non minus magnam
+          obcaecati, tenetur recusandae, corporis itaque suscipit. Vero illo nulla
+          asperiores laudantium tempore porro!
+        </p>
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#babyYodaModal">
+          View Details
+        </button>
+      </div>
+    </article>
+    <article class="card col-12 col-sm-6 col-md-4 col-lg-3">
+      <img src="img/banana.svg" class="card-img-top" alt="Banana" />
+      <div class="card-body">
+        <h5 class="card-title">Banana</h5>
+        <p class="card-text">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Porro fuga
+          autem possimus eveniet facere, non minus magnam obcaecati, tenetur
+          recusandae, corporis itaque suscipit. Vero illo nulla asperiores
+          laudantium tempore porro!
+        </p>
+        <a href="#" class="btn btn-primary">Go somewhere</a>
+      </div>
+    </article>
+    <article class="card col-12 col-sm-6 col-md-4 col-lg-3">
+      <img src="img/girl.svg" class="card-img-top" alt="Girl" />
+      <div class="card-body">
+        <h5 class="card-title">Girl</h5>
+        <p class="card-text">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Porro fuga
+          autem possimus eveniet facere, non minus magnam obcaecati, tenetur
+          recusandae, corporis itaque suscipit. Вero illo nulla asperiores
+          laudantium tempore porro!
+        </p>
+        <a href="#" class="btn btn-primary">Go somewhere</a>
+      </div>
+    </article>
+    <article class="card col-12 col-sm-6 col-md-4 col-lg-3">
+      <img src="img/viking.svg" class="card-img-top" alt="Viking" />
+      <div class="card-body">
+        <h5 class="card-title">Viking</h5>
+        <p class="card-text">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Porro fuga
+          autem possimus eveniet facere, non minus magnam obcaecati, tenetur
+          recusandae, corporis itaque suscipit. Вero illo nulla asperiores
+          laudantium tempore porro!
+        </p>
+        <a href="#" class="btn btn-primary">Go somewhere</a>
+      </div>
+    </article>
+  </div>
 </section>
